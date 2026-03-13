@@ -1,0 +1,5 @@
+- https://stefvanbuuren.name/fimd/sec-simplesolutions.html
+- https://www.tylervigen.com/spurious-correlations
+- https://jumpingrivers.github.io/datasauRus/ 
+- https://en.wikipedia.org/wiki/Anscombe%27s_quartet 
+- https://en.wikipedia.org/wiki/Correlation 
